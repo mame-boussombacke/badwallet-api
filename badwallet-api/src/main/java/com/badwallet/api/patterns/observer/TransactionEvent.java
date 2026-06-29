@@ -1,13 +1,11 @@
 package com.badwallet.api.patterns.observer;
 
 import com.badwallet.api.model.Transaction;
-import lombok.Getter;
 
 /**
  * PATTERN OBSERVER - Événement
  * Encapsule les données d'un événement de transaction.
  */
-@Getter
 public class TransactionEvent {
     private final Transaction transaction;
     private final String walletCode;
@@ -18,4 +16,8 @@ public class TransactionEvent {
         this.walletCode = walletCode;
         this.eventType = eventType;
     }
+
+    public Transaction getTransaction() { return transaction; }
+    public String getWalletCode() { return walletCode; }
+    public String getEventType() { return eventType; }
 }

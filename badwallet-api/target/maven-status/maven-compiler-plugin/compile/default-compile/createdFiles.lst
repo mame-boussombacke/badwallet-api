@@ -1,0 +1,10 @@
+com\badwallet\api\dto\DepositRequest.class
+com\badwallet\api\model\Wallet.class
+com\badwallet\api\model\Transaction.class
+com\badwallet\api\patterns\strategy\FeeStrategy.class
+com\badwallet\api\patterns\observer\TransactionEvent.class
+com\badwallet\api\dto\PayRequest.class
+com\badwallet\api\dto\CreateWalletRequest.class
+com\badwallet\api\patterns\observer\TransactionObserver.class
+com\badwallet\api\model\TransactionStatus.class
+com\badwallet\api\model\TransactionType.class

@@ -1,10 +1,23 @@
 package com.badwallet.api.dto;
 
 import jakarta.validation.constraints.*;
-import lombok.*;
+import java.math.BigDecimal;
 
-@Data @NoArgsConstructor @AllArgsConstructor
 public class DepositRequest {
-    @NotNull @DecimalMin("1.0") private java.math.BigDecimal amount;
+    @NotNull @DecimalMin("1.0") private BigDecimal amount;
     @NotBlank private String paymentMethod;
+
+    public DepositRequest() {
+    }
+
+    public DepositRequest(BigDecimal amount, String paymentMethod) {
+        this.amount = amount;
+        this.paymentMethod = paymentMethod;
+    }
+
+    public BigDecimal getAmount() { return amount; }
+    public void setAmount(BigDecimal amount) { this.amount = amount; }
+
+    public String getPaymentMethod() { return paymentMethod; }
+    public void setPaymentMethod(String paymentMethod) { this.paymentMethod = paymentMethod; }
 }
